@@ -1,6 +1,5 @@
 ```
 // Setup your new EntryModel
-
 $entry = new EntryModel();
 $entry->getContent()->title = 'My Title';
 $entry->sectionId = 1;
