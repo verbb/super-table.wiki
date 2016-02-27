@@ -1,3 +1,4 @@
+```
 // Setup your new EntryModel
 
 $entry = new EntryModel();
@@ -33,3 +34,4 @@ $entry->setContentFromPost(array('superTableField' => $superTableData));
 
 // When you're done, save the entry
 craft()->entries->saveEntry($entry);
+```
