@@ -20,7 +20,7 @@ The variables below will help you figure out the correct block type to use (even
     <input type="hidden" name="fields[{{ fieldHandle }}]" value="">
 
     {# Ensure any existing rows in your Super Table field are saved #}
-    {% for block in currentUser.mySuperTableField %}
+    {% for block in currentUser[fieldHandle] %}
         <input type="hidden" name="fields[{{ fieldHandle }}][{{ block.id }}][type]" value="{{ blocktype }}">
         <input type="hidden" name="fields[{{ fieldHandle }}][{{ block.id }}][enabled]" value="1">
 
