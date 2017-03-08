@@ -25,7 +25,7 @@ foreach ($blocks as $block) {
 Or the equivalent in Twig
 
 ```
-{% set blocks = craft.superTable.blocks() %}
+{% set blocks = craft.superTable.blocks({ ownerId: '149081', fieldId: '563' }) %}
 
 {% for block in blocks %}
     {% for fieldLayoutField in block.getFieldLayout().getFields() %}
