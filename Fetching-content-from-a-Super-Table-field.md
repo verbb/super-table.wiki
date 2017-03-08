@@ -21,3 +21,15 @@ foreach ($blocks as $block) {
     var_dump($values);
 }
 ```
+
+Or the equivalent in Twig
+
+```
+{% set blocks = craft.superTable.blocks() %}
+
+{% for block in blocks %}
+    {% for fieldLayoutField in block.getFieldLayout().getFields() %}
+        {% set field = fieldLayoutField.getField() %}
+    {% endfor %}
+{% endfor %}
+```
